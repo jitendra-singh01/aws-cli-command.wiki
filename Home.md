@@ -1,19 +1,18 @@
 Welcome to the aws-cli-command wiki!
-# AWS CLI Commands :
+# AWS CLI Commands:
 
 # 1) IAM 
 ### Prerequisite:
-
--> AWS cli configured with Access key and secret access of a IAM User with IAM Administrator access policy attached.
+**AWS cli configured with Access key and secret access of a IAM User with IAM Administrator access policy attached.**
  
 
-**Create User:**
+## **Create User:**
 aws iam create-user --user-name Dave
 
-**Create Group:**
+## **Create Group:**
 aws iam create-group --group-name Developer
 
-**Add user to group:**
+## **Add user to group:**
 aws iam add-user-to-group --user-name Dave --group-name Developer
 
 **Create policy:**
